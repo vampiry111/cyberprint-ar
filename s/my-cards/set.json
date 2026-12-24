@@ -1,0 +1,19 @@
+{
+  "v": 2,
+  "title": "",
+  "serial": "CP-20261223-JWE89S8W",
+  "targets": "targets.mind.gz",
+  "cards": [
+    {
+      "name": "印刷品區目前的作品",
+      "preview": "card-1.jpg",
+      "content": {
+        "type": "glb",
+        "src": "card-1.bin",
+        "pose": "stand",
+        "lift": false,
+        "sealed": true
+      }
+    }
+  ]
+}
