@@ -1,0 +1,1 @@
+{"v":2,"title":"小幫手測試","serial":"CP-TEST-A","cards":[{"name":"鳥","preview":"card-1.jpg","content":{"type":"image","src":"card-1.jpg","lift":false}},{"name":"動畫","preview":"card-2.jpg","content":{"type":"glb","src":"card-2.bin","pose":"stand","lift":false,"sealed":true}}],"targets":"targets.mind.gz"}
